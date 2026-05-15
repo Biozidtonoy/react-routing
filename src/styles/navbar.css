@@ -1,0 +1,33 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.navBar{
+    background-color: tomato;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+   
+}
+
+.navBar a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+.navBar a:hover{
+    transform: scale(1.1);
+    text-decoration: underline;
+}
