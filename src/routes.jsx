@@ -1,16 +1,34 @@
-import App from './App';
 import Menu from './pages/Menu';
 import About from './pages/About';
 import Dashboard from './pages/Dashboard';
+import Home from './pages/Home';
+import Profile from './pages/Profile';
+import Order from './pages/Order';
+import Pizza from './pages/Pizza';
+import Burger from './pages/Burger';
+import NotFound from './pages/NotFound';
+import ErrorPage from './pages/ErrorPage';
+
 
 const routes = [
         {
             path : '/',
-            element : <App/>,
+            element : <Home/>,
         },
         {
             path : '/menu',
-            element : <Menu/>
+            element : <Menu/>,
+            errorElement : <ErrorPage/>,
+            children : [
+                {
+                    path : "burger",
+                    element : <Burger/>
+                },
+                {
+                    path : "pizza",
+                    element : <Pizza/>
+                }
+            ]
         },
         {
             path : '/about',
@@ -18,7 +36,22 @@ const routes = [
         },
         {
             path : '/dashboard',
-            element : <Dashboard/>
+            element : <Dashboard/>,
+            children : [
+                {
+                    path : 'profile',
+                    element : <Profile/>
+                },
+                {
+                    path : 'order',
+                    element : <Order/>
+                }
+
+            ]
+        },
+        {
+            path : "*",
+            element : <NotFound/>
         }
         
 ]
