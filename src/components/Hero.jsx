@@ -8,7 +8,7 @@ function Hero() {
         <p className="text-2xl flex justify-center">Here You will find the most delicious Food ever!</p>
     </main>
     </>
-  )
+  );
 }
 
-export default Hero
+export default Hero;

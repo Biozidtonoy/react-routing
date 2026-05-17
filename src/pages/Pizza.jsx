@@ -7,7 +7,7 @@ function Pizza() {
         welcome to pizza page
     </h1>
     </>
-  )
+  );
 }
 
-export default Pizza
+export default Pizza;

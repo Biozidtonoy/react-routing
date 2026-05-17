@@ -4,7 +4,7 @@ function ErrorPage() {
     <>
     <h1>Something went wrong</h1>
     </>
-  )
+  );
 }
 
-export default ErrorPage
+export default ErrorPage;

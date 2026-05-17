@@ -1,6 +1,6 @@
-import { Link } from "react-router"
+import { Link } from "react-router";
 
-Link
+Link;
 function NotFound() {
   return (
     <>
@@ -10,7 +10,7 @@ function NotFound() {
         <Link to="/">You can go back to the home Page by clicking this link</Link>
       </nav>
     </>
-  )
+  );
 }
 
-export default NotFound
+export default NotFound;

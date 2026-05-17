@@ -1,5 +1,5 @@
-import Navbar from "../components/Navbar"
-import { Link, Outlet } from "react-router"
+import Navbar from "../components/Navbar";
+import { Link, Outlet } from "react-router";
 
 function Dashboard() {
   return (
@@ -13,7 +13,7 @@ function Dashboard() {
 
     <Outlet/>
     </>
-  )
+  );
 }
 
-export default Dashboard
+export default Dashboard;

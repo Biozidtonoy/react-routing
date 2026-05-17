@@ -1,4 +1,4 @@
-import Navbar from "../components/Navbar"
+import Navbar from "../components/Navbar";
 
 
 function About() {
@@ -6,7 +6,7 @@ function About() {
     <>
     <Navbar/>
     </>
-  )
+  );
 }
 
-export default About
+export default About;

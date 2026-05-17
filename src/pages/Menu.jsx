@@ -1,5 +1,5 @@
-import Navbar from "../components/Navbar"
-import { Link, Outlet } from "react-router"
+import Navbar from "../components/Navbar";
+import { Link, Outlet } from "react-router";
 
 function Menu() {
   return (
@@ -13,7 +13,7 @@ function Menu() {
     </nav>
     <Outlet/>
     </>
-  )
+  );
 }
 
-export default Menu
+export default Menu;

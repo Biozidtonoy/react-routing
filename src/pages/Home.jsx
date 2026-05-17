@@ -7,7 +7,7 @@ function Home() {
     <Navbar/>
     <Hero/>
     </>
-  )
+  );
 }
 
-export default Home
+export default Home;
